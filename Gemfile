@@ -1,6 +1,8 @@
 source "https://rubygems.org"
 
-gem "carrierwave"
+gem "mini_magick" # image thumbnails
+
+gem "carrierwave" # image upload
 
 # Bundle edge Rails instead: gem "rails", github: "rails/rails", branch: "main"
 gem "rails", "~> 8.0.2"
